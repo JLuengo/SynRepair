@@ -1,0 +1,9 @@
+{
+ "v2": {
+  "rmse": 0.8293192900588422,
+  "rmse_dirty_rows": 5.882679898506182,
+  "rmse_clean_rows": 0.06287056060737072,
+  "n_dirty_rows": 173,
+  "n_changed_rows": 62
+ }
+}

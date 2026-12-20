@@ -1,0 +1,5 @@
+# Published comparison methods
+FROM python:3.12-slim
+RUN pip install --no-cache-dir numpy==2.3.5 scipy==1.17.1 scikit-learn==1.9.1 pandas==2.3.3 numba==0.63.1 \
+    llvmlite==0.46.0 tigramite==5.2.7.0 matplotlib==3.11.2 tqdm==4.70.1 joblib==1.6.0 threadpoolctl==3.8.0 \
+ && python -c "import numpy, scipy, sklearn, tigramite, numba; print(numpy.__version__, scipy.__version__, sklearn.__version__, tigramite.__version__, numba.__version__)"

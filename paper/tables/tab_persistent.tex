@@ -1,0 +1,13 @@
+\begin{tabular}{lrrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Mean NRMSE} & \multicolumn{3}{c}{\ours{} against SHoTClean} & \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Mechanism & Unrepaired & SHoTClean & Fixed rule & \ours{} & Ratio & Lower & $p_{\mathrm{Holm}}$ & Recall \\
+\midrule
+Bursts of 2--5 steps & 0.968 & 0.377 & 0.362 & \textbf{0.197} & 0.555 & 19/21 & $2.9\times10^{-5}$ & 0.97 \\
+Held values, 5 steps & 0.220 & 0.302 & 0.349 & \textbf{0.281} & 0.857 & 11/21 & 1.000 & 0.03 \\
+Held values, 20 steps & 0.288 & 0.360 & 0.411 & \textbf{0.356} & 0.976 & 10/21 & 1.000 & $<$0.01 \\
+Offsets, 5 steps & 0.973 & 0.557 & 0.928 & \textbf{0.303} & 0.748 & 16/21 & $8.5\times10^{-4}$ & 0.92 \\
+Offsets, 20 steps & 0.983 & \textbf{0.815} & 1.050 & 0.993 & 1.498 & 5/21 & 0.030 & 0.01 \\
+\bottomrule
+\end{tabular}

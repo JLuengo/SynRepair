@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Injected values (\%)} & \multicolumn{5}{c}{Leak rule / best published, by error rate} & Leak rule / & Truncated: \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-8}
+Dataset & Off grid & At an extreme & 0.05 & 0.10 & 0.15 & 0.20 & 0.25 & oracle & rule / input \\
+\midrule
+Stock & 94.2 & 5.8 & \textbf{0.34} & \textbf{0.37} & \textbf{0.35} & \textbf{0.39} & \textbf{0.35} & 1.01--1.03 & 1.00--1.00 \\
+FRED & 80.5 & 19.5 & \textbf{0.69} & \textbf{0.60} & \textbf{0.63} & \textbf{0.66} & \textbf{0.68} & 1.19--1.70 & 1.01--1.06 \\
+CA & 88.0 & 12.0 & \textbf{0.30} & \textbf{0.32} & \textbf{0.32} & \textbf{0.33} & \textbf{0.33} & 1.00--1.03 & 1.00--1.00 \\
+KPI & 97.9 & 2.1 & \textbf{0.39} & \textbf{0.48} & \textbf{0.53} & \textbf{0.56} & \textbf{0.57} & 1.01--1.09 & 1.00--1.00 \\
+Exchange & 68.2 & 31.8 & \textbf{0.43} & \textbf{0.42} & \textbf{0.37} & \textbf{0.31} & \textbf{0.23} & 1.02--1.13 & 1.00--1.00 \\
+UCI & 69.1 & 30.9 & 1.17 & 1.06 & \textbf{0.84} & \textbf{0.65} & \textbf{0.52} & 1.05--1.18 & 0.96--0.97 \\
+PSM & 89.0 & 11.0 & 1.14 & 1.15 & 1.14 & 1.14 & 1.13 & 1.45--2.22 & 1.13--1.16 \\
+Porto & 3.7 & 96.3 & \textbf{0.47} & 1.31 & 2.35 & 3.31 & 3.67 & 6.42--20.20 & 1.01--1.02 \\
+\bottomrule
+\end{tabular}

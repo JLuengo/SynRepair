@@ -1,0 +1,30 @@
+{
+ "identity": {
+  "rmse": 4.09650703030366,
+  "rmse_dirty_rows": 4.09650703030366,
+  "rmse_clean_rows": NaN,
+  "n_dirty_rows": 5000,
+  "n_changed_rows": 0
+ },
+ "hampel": {
+  "rmse": 4.096147416384562,
+  "rmse_dirty_rows": 4.096147416384562,
+  "rmse_clean_rows": NaN,
+  "n_dirty_rows": 5000,
+  "n_changed_rows": 863
+ },
+ "lazy_syn": {
+  "rmse": 4.096178417787986,
+  "rmse_dirty_rows": 4.096178417787986,
+  "rmse_clean_rows": NaN,
+  "n_dirty_rows": 5000,
+  "n_changed_rows": 11
+ },
+ "selftuned": {
+  "rmse": 4.096503574537508,
+  "rmse_dirty_rows": 4.096503574537508,
+  "rmse_clean_rows": NaN,
+  "n_dirty_rows": 5000,
+  "n_changed_rows": 11
+ }
+}

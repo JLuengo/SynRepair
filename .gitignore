@@ -1,0 +1,15 @@
+/ts_repair/ext_data/
+/ts_repair/ext9_data/
+/ts_repair/ext10_data/
+/ts_repair/ext_shotclean/
+/ts_repair/ext_tools/
+/ts_repair/results*/cache/
+/ts_repair/results*/**/parts/
+/ts_repair/results*/**/cal_parts/
+/ts_repair/results*/**/oracle_parts/
+*.pkl
+*.pickle
+__pycache__/
+*.py[cod]
+*.log
+logs/

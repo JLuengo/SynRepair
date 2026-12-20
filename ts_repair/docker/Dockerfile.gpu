@@ -1,0 +1,3 @@
+# SynRepair training and inference
+FROM pytorch/pytorch:2.5.1-cuda12.1-cudnn9-runtime
+RUN pip install --no-cache-dir numpy==2.4.6 scipy==1.17.1 joblib==1.6.0 && python -c "import torch, numpy, scipy; print(torch.__version__, numpy.__version__, scipy.__version__)"

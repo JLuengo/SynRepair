@@ -1,0 +1,9 @@
+{
+ "v2": {
+  "rmse": 4.096515749429938,
+  "rmse_dirty_rows": 4.096515749429938,
+  "rmse_clean_rows": NaN,
+  "n_dirty_rows": 5000,
+  "n_changed_rows": 2
+ }
+}

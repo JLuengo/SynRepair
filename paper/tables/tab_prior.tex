@@ -1,0 +1,15 @@
+\begin{tabular}{lrrrrr}
+\toprule
+ & \multicolumn{2}{c}{Benchmark} & \multicolumn{3}{c}{External collections} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-6}
+Generator & Original & Truncated & Whole row & One left out & Clean \\
+\midrule
+Complete, seed 1 & 1 & 1 & 1 & -- & 0.0774 \\
+\addlinespace
+Without legitimate peaks & 0.973 & 1.004 & 1.025 & 0.960--1.155 & 0.1315 \\
+Without bursts of errors & 1.023 & 0.999 & 0.985 & 0.971--0.996 & 0.0587 \\
+Without uniform errors & 1.021 & 1.012 & 0.998 & 0.992--1.008 & 0.0465 \\
+Without quantization & 0.988 & 0.992 & 0.989 & 0.979--1.005 & 0.1235 \\
+Only stationary autoregressive & 1.182 & 1.187 & 1.232 & 1.193--1.249 & 0.1295 \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,29 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+ & \multicolumn{4}{c}{Whole row (21 collections)} & \multicolumn{3}{c}{Mean NRMSE} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-8}
+Method & NRMSE & Ratio & Lower & $p_{\mathrm{Holm}}$ & Single (16) & Subset (14) & Clean (21) \\
+\midrule
+\ours{} & 0.168 & -- & -- & -- & 0.301 & 0.514 & 0.068 \\
+\addlinespace
+Calibrated SHoTClean & 0.347 & 0.471 & 20 & $1.5\times10^{-5}$ & 0.265 & 0.348 & 0.177 \\
+Best calibrated method & 0.352 & 0.468 & 20 & $1.5\times10^{-5}$ & 0.268 & 0.353 & 0.176 \\
+SHoTClean-B & 0.333 & 0.481 & 20 & $1.5\times10^{-5}$ & 0.291 & 0.357 & 0.219 \\
+SHoTClean-S & 0.393 & 0.368 & 21 & $1.5\times10^{-5}$ & 0.181 & 0.327 & 0.101 \\
+SHoTClean-P & 0.367 & 0.400 & 21 & $1.5\times10^{-5}$ & 0.194 & 0.308 & 0.122 \\
+SHoTClean-C & -- & -- & -- & -- & 0.244 & 0.321 & -- \\
+LsGreedy & 0.343 & 0.368 & 21 & $1.5\times10^{-5}$ & 0.179 & 0.247 & 0.154 \\
+MTCSC & 0.403 & 0.361 & 21 & $1.5\times10^{-5}$ & 0.204 & 0.329 & 0.143 \\
+SCREEN & 0.465 & 0.304 & 21 & $1.5\times10^{-5}$ & 0.224 & 0.392 & 0.121 \\
+SpeedAcc & 0.564 & 0.259 & 21 & $1.5\times10^{-5}$ & 0.280 & 0.479 & 0.148 \\
+EWMA & 0.619 & 0.198 & 21 & $1.5\times10^{-5}$ & 0.479 & 0.575 & 0.495 \\
+\addlinespace
+Time-RCD (calibrated threshold) & 0.651 & 0.178 & 21 & $1.5\times10^{-5}$ & 0.297 & 0.510 & 0.163 \\
+Time-RCD (threshold 0.5) & 0.664 & 0.174 & 21 & $1.5\times10^{-5}$ & 0.316 & 0.525 & 0.176 \\
+Hampel filter & 0.369 & 0.352 & 21 & $1.5\times10^{-5}$ & 0.201 & 0.264 & 0.226 \\
+MTSClean & 4.624 & 0.100 & 21 & $1.5\times10^{-5}$ & 5.500 & 6.428 & 4.070 \\
+\addlinespace
+Fixed rule & 0.306 & 0.620 & 18 & $6.7\times10^{-5}$ & 0.253 & 0.307 & 0.221 \\
+Unrepaired input & 0.678 & 0.168 & 21 & $1.5\times10^{-5}$ & 0.294 & 0.532 & 0.000 \\
+\bottomrule
+\end{tabular}

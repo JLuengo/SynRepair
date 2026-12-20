@@ -1,0 +1,26 @@
+{
+ "mode": "v2",
+ "ks": [
+  3,
+  9,
+  27,
+  81
+ ],
+ "anchor_k": 9,
+ "pmin": 8,
+ "ratio_min": 12.0,
+ "band": 8,
+ "winsor": 5.0,
+ "det_div": 4,
+ "det_cap": 1001,
+ "lsg_div": 10.0,
+ "floor": 0.001,
+ "grid_thr": 0.6,
+ "seed": 0,
+ "injector": "fixed",
+ "val_w": 0.5,
+ "sched": "v2",
+ "first_pass": "v2",
+ "steps": 12000,
+ "icl_net": "icl_net.py"
+}
